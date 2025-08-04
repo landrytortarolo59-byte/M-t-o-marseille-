@@ -1,0 +1,88 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Météo Marseille - 4 août 2025</title>
+  <style>
+    body { font-family: Arial, sans-serif; background: #f5f8fa; color: #333; margin: 20px; }
+    h1, h2 { color: #2a7ae2; }
+    .section { margin-bottom: 30px; }
+    table { border-collapse: collapse; width: 100%; max-width: 800px; }
+    th, td { border: 1px solid #ccc; padding: 10px; text-align: center; }
+    .emoji { font-size: 24px; }
+    .fiabilite { font-weight: bold; }
+    .fiabilite.green { color: green; }
+  </style>
+</head>
+<body>
+
+  <h1>Météo Marseille</h1>
+  <p><strong>Dernière actualisation :</strong> 18h03</p>
+  <p><strong>Date :</strong> Lundi 4 août 2025</p>
+
+  <div class="section">
+    <h2>Lundi 4 août 2025</h2>
+    <table>
+      <tr>
+        <th>Moment</th>
+        <td class="emoji">🌅 Matin</td>
+        <td class="emoji">🌞 A-P</td>
+        <td class="emoji">🌇 Soir</td>
+        <td class="emoji">🌙 Nuit</td>
+      </tr>
+      <tr>
+        <th>Temps</th>
+        <td>⛅️</td>
+        <td>⛅️</td>
+        <td>⛅️</td>
+        <td>🌙</td>
+      </tr>
+      <tr>
+        <th>Température</th>
+        <td>20°</td>
+        <td>30°</td>
+        <td>28°</td>
+        <td>24°</td>
+      </tr>
+    </table>
+    <p>Ensoleillé mais voilé en raison de cirrostratus, cirrus et cirrocumulus (nuages d'altitude) → signe de changement de temps (canicule).<br>
+    Températures estivales mais modérées.</p>
+    <ul>
+      <li>Vent : léger</li>
+      <li>Direction : SO</li>
+      <li>Pluviométrie : 0 mm</li>
+      <li>Risque de pluie : 0%</li>
+      <li class="fiabilite green">Fiabilité : 🟢</li>
+    </ul>
+  </div>
+
+  <!-- Répète ce bloc pour chaque jour suivant -->
+
+  <div class="section">
+    <h2>Tendance longue</h2>
+    <table>
+      <tr>
+        <th>Jour</th><th>Matin</th><th>Après-midi</th>
+      </tr>
+      <tr><td>Jeudi 07</td><td>☀️ 21°</td><td>☀️ 32°</td></tr>
+      <tr><td>Vendredi 08</td><td>☀️ 22°</td><td>☀️ 34°</td></tr>
+      <tr><td>Samedi 09</td><td>☀️ 23°</td><td>☀️ 34°</td></tr>
+    </table>
+    <p>➡️ Après le 10 août : <strong>☀️🌡 Temps caniculaire durable jusqu’au 25 août</strong></p>
+  </div>
+
+  <div class="section">
+    <h2>Légende</h2>
+    <p>
+      ☀️ Ensoleillé &nbsp;&nbsp; ⛅️ Soleil dominant &nbsp;&nbsp; 🌧 Pluie &nbsp;&nbsp; 🌩 Risque orage &nbsp;&nbsp; 🌙 Nuit claire <br>
+      🟢 Fiabilité parfaite &nbsp;&nbsp; 🟡 Doutes &nbsp;&nbsp; 🟠 Incertain &nbsp;&nbsp; 🔴 Scénario faible
+    </p>
+  </div>
+
+</body>
+</html>
+
+
+---
+
